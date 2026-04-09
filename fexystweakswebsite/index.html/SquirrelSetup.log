@@ -1,0 +1,81 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fexys Tweaks</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-black text-white font-sans">
+
+<nav class="flex justify-between items-center px-10 py-4 bg-gray-900">
+  <h1 class="text-cyan-400 font-bold text-xl">Fexys Tweaks</h1>
+</nav>
+
+<section class="text-center py-20">
+  <h1 class="text-5xl font-bold text-cyan-400">Fexys Tweaks</h1>
+  <p class="mt-4 text-xl">Boost FPS. Lower Latency. Dominate Every Game.</p>
+  <a href="#pricing" class="mt-6 inline-block px-6 py-3 bg-cyan-400 text-black rounded-2xl font-bold">Buy Now</a>
+</section>
+
+<section class="py-16 text-center px-10">
+  <h2 class="text-3xl font-bold mb-10">FPS Proof</h2>
+  <div class="grid md:grid-cols-3 gap-6">
+    <div class="bg-gray-900 p-6 rounded-2xl"><h3>Before</h3><p>120 FPS</p></div>
+    <div class="bg-gray-900 p-6 rounded-2xl"><h3>After</h3><p class="text-green-400">200 FPS</p></div>
+    <div class="bg-gray-900 p-6 rounded-2xl"><h3>Latency</h3><p class="text-green-400">-30%</p></div>
+  </div>
+</section>
+
+<section id="pricing" class="text-center py-16">
+  <h2 class="text-3xl font-bold mb-10">Buy Tweaks</h2>
+
+  <div class="grid md:grid-cols-3 gap-8 px-10">
+
+    <div class="bg-gray-900 p-6 rounded-2xl">
+      <h3>Basic</h3>
+      <p>€10</p>
+      <form action="https://www.paypal.com/cgi-bin/webscr" method="post">
+        <input type="hidden" name="cmd" value="_xclick">
+        <input type="hidden" name="business" value="matejdimitrijevic782@gmail.com">
+        <input type="hidden" name="item_name" value="Fexys Basic Pack">
+        <input type="hidden" name="amount" value="10.00">
+        <input type="hidden" name="currency_code" value="EUR">
+        <input type="hidden" name="return" value="download.html">
+        <button class="bg-cyan-400 text-black px-4 py-2 rounded-xl w-full">BUY</button>
+      </form>
+    </div>
+
+    <div class="bg-gray-900 p-6 rounded-2xl">
+      <h3>Pro</h3>
+      <p>€25</p>
+      <form action="https://www.paypal.com/cgi-bin/webscr" method="post">
+        <input type="hidden" name="cmd" value="_xclick">
+        <input type="hidden" name="business" value="matejdimitrijevic782@gmail.com">
+        <input type="hidden" name="item_name" value="Fexys Pro Pack">
+        <input type="hidden" name="amount" value="25.00">
+        <input type="hidden" name="currency_code" value="EUR">
+        <input type="hidden" name="return" value="download.html">
+        <button class="bg-cyan-400 text-black px-4 py-2 rounded-xl w-full">BUY</button>
+      </form>
+    </div>
+
+    <div class="bg-gray-900 p-6 rounded-2xl">
+      <h3>Elite</h3>
+      <p>€50</p>
+      <form action="https://www.paypal.com/cgi-bin/webscr" method="post">
+        <input type="hidden" name="cmd" value="_xclick">
+        <input type="hidden" name="business" value="matejdimitrijevic782@gmail.com">
+        <input type="hidden" name="item_name" value="Fexys Elite Pack">
+        <input type="hidden" name="amount" value="50.00">
+        <input type="hidden" name="currency_code" value="EUR">
+        <input type="hidden" name="return" value="download.html">
+        <button class="bg-cyan-400 text-black px-4 py-2 rounded-xl w-full">BUY</button>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>

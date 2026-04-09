@@ -1,0 +1,18 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+  <title>Downloading...</title>
+</head>
+<body style="background:black; color:white; text-align:center; padding-top:100px;">
+
+<h1>Thanks for your purchase!</h1>
+<p>Your download is starting...</p>
+
+<script>
+  window.onload = function() {
+    window.location.href = "FexysTweaks.zip";
+  }
+</script>
+
+</body>
+</html>
